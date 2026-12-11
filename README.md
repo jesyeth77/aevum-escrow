@@ -45,7 +45,7 @@ QDay Discord `/faucet`). Explorer: https://explorer-test.qday.info.
 - `Checkout`: `0x205a433b7255aa180740a8cb41a6b7d475eca4c3`
   — [explorer](https://explorer-test.qday.info/address/0x205a433b7255aa180740a8cb41a6b7d475eca4c3)
   — deploy tx [`0xd0b9addb90fb3e1fc2f3dadeb0a1c3a80b68572c462cd90d1f9bd7e7a085110b`](https://explorer-test.qday.info/tx/0xd0b9addb90fb3e1fc2f3dadeb0a1c3a80b68572c462cd90d1f9bd7e7a085110b)
-- Deploy commit: `4503909123b2696f0ef3709339bc04a4f53e078c`
+- Deploy commit: `c76a22e3d7fb0f13084ff4fc3692757078f231cf`
 
 #### Verified on-chain (live testnet, 11 Dec 2026)
 
